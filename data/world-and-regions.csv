@@ -1,0 +1,595 @@
+region,year,international_students,international_share,students_abroad
+Australia and New Zealand,1998,115349,6.59,10986
+Australia and New Zealand,1999,124385,7.11,11388
+Australia and New Zealand,2000,113974,6.51,11830
+Australia and New Zealand,2001,132056,7.38,12660
+Australia and New Zealand,2002,197351,10.78,13562
+Australia and New Zealand,2003,214519,11.43,13452
+Australia and New Zealand,2004,208376,10.95,15704
+Australia and New Zealand,2005,217808,11.33,13546
+Australia and New Zealand,2006,221621,11.42,14071
+Australia and New Zealand,2007,244573,12.38,14768
+Australia and New Zealand,2008,262200,12.91,14208
+Australia and New Zealand,2009,295988,14.16,15027
+Australia and New Zealand,2010,309109,14.64,15610
+Australia and New Zealand,2011,303451,14.36,16063
+Australia and New Zealand,2012,290583,13.7,16789
+Australia and New Zealand,2013,291221,13.66,17560
+Australia and New Zealand,2014,314940,14.66,17750
+Australia and New Zealand,2015,351529,16.17,17779
+Australia and New Zealand,2016,389366,17.78,18886
+Australia and New Zealand,2017,433880,21.23,18901
+Australia and New Zealand,2018,497216,25.56,19023
+Australia and New Zealand,2019,562162,27.43,19267
+Australia and New Zealand,2020,501978,24.94,19600
+Australia and New Zealand,2021,409089,20.61,18022
+Australia and New Zealand,2022,407397,21.4,18158
+Australia and New Zealand,2023,503481,25.66,18238
+Australia and New Zealand,2024,624458,29.94,19264
+Central Asia,1998,20728,2.19,45915
+Central Asia,1999,20728,2.26,46213
+Central Asia,2000,21210,2.01,43684
+Central Asia,2001,16761,1.43,44988
+Central Asia,2002,22319,1.74,51174
+Central Asia,2003,22406,1.63,49230
+Central Asia,2004,27382,1.83,56077
+Central Asia,2005,33954,2.27,63689
+Central Asia,2006,39532,2.43,68256
+Central Asia,2007,42330,2.58,74015
+Central Asia,2008,39931,2.4,94802
+Central Asia,2009,34376,2.12,85391
+Central Asia,2010,32299,2.07,93580
+Central Asia,2011,27483,1.74,101810
+Central Asia,2012,22817,1.43,105833
+Central Asia,2013,22299,1.42,129372
+Central Asia,2014,24978,1.65,161816
+Central Asia,2015,25433,1.74,182294
+Central Asia,2016,29764,2.07,202965
+Central Asia,2017,31980,2.18,197012
+Central Asia,2018,33961,2.29,217565
+Central Asia,2019,46640,2.9,246109
+Central Asia,2020,82775,4.68,293392
+Central Asia,2021,106121,5.56,315013
+Central Asia,2022,124012,7.67,328833
+Central Asia,2023,112959,4.48,315470
+Central Asia,2024,99196,3.51,338466
+Central and Southern Asia,1998,,,160640
+Central and Southern Asia,1999,30439,0.27,162848
+Central and Southern Asia,2000,30921,0.23,169605
+Central and Southern Asia,2001,27275,0.19,193236
+Central and Southern Asia,2002,33187,0.22,227679
+Central and Southern Asia,2003,32898,0.21,249497
+Central and Southern Asia,2004,38353,0.23,273905
+Central and Southern Asia,2005,48862,0.28,299431
+Central and Southern Asia,2006,56086,0.29,311329
+Central and Southern Asia,2007,61415,0.28,348854
+Central and Southern Asia,2008,61883,0.25,405489
+Central and Southern Asia,2009,60431,0.22,437111
+Central and Southern Asia,2010,63489,0.21,462661
+Central and Southern Asia,2011,63238,0.17,480220
+Central and Southern Asia,2012,59853,0.15,475268
+Central and Southern Asia,2013,68772,0.18,519038
+Central and Southern Asia,2014,80698,0.19,608469
+Central and Southern Asia,2015,87093,0.2,685363
+Central and Southern Asia,2016,99777,0.23,781343
+Central and Southern Asia,2017,106681,0.24,827924
+Central and Southern Asia,2018,107956,0.24,907897
+Central and Southern Asia,2019,123577,0.26,1036523
+Central and Southern Asia,2020,164558,0.34,1173231
+Central and Southern Asia,2021,252666,0.49,1223702
+Central and Southern Asia,2022,310055,0.58,1405771
+Central and Southern Asia,2023,298193,0.53,1682489
+Central and Southern Asia,2024,284430,0.49,1923430
+Eastern Asia,1998,104905,0.78,293664
+Eastern Asia,1999,106037,0.76,300826
+Eastern Asia,2000,112141,0.75,315217
+Eastern Asia,2001,118288,0.69,355369
+Eastern Asia,2002,131006,0.65,412085
+Eastern Asia,2003,,,477663
+Eastern Asia,2004,,,523498
+Eastern Asia,2005,160170,0.56,565122
+Eastern Asia,2006,173366,0.55,572140
+Eastern Asia,2007,195714,0.59,616917
+Eastern Asia,2008,220556,0.63,655174
+Eastern Asia,2009,249590,0.67,719623
+Eastern Asia,2010,274997,0.7,788946
+Eastern Asia,2011,299895,0.76,838916
+Eastern Asia,2012,309383,0.76,872191
+Eastern Asia,2013,325384,0.77,914495
+Eastern Asia,2014,335848,0.67,964782
+Eastern Asia,2015,355540,0.69,1011481
+Eastern Asia,2016,390355,0.75,1060057
+Eastern Asia,2017,443412,0.85,1122636
+Eastern Asia,2018,501337,0.95,1189457
+Eastern Asia,2019,566329,1.03,1253215
+Eastern Asia,2020,629280,1.08,1306352
+Eastern Asia,2021,628788,1.02,1218356
+Eastern Asia,2022,617719,0.95,1234834
+Eastern Asia,2023,612258,0.91,1262488
+Eastern Asia,2024,641881,0.94,1314793
+Eastern and South-Eastern Asia,1998,156616,0.73,448266
+Eastern and South-Eastern Asia,1999,158101,0.69,455945
+Eastern and South-Eastern Asia,2000,179433,0.74,459699
+Eastern and South-Eastern Asia,2001,183093,0.68,508752
+Eastern and South-Eastern Asia,2002,209218,0.69,577441
+Eastern and South-Eastern Asia,2003,227436,0.68,649101
+Eastern and South-Eastern Asia,2004,226408,0.61,685766
+Eastern and South-Eastern Asia,2005,238191,0.6,727891
+Eastern and South-Eastern Asia,2006,256728,0.6,740328
+Eastern and South-Eastern Asia,2007,288262,0.63,801276
+Eastern and South-Eastern Asia,2008,325305,0.68,854364
+Eastern and South-Eastern Asia,2009,387789,0.76,937087
+Eastern and South-Eastern Asia,2010,423105,0.79,1014876
+Eastern and South-Eastern Asia,2011,455532,0.83,1068595
+Eastern and South-Eastern Asia,2012,455671,0.8,1103128
+Eastern and South-Eastern Asia,2013,498126,0.84,1154084
+Eastern and South-Eastern Asia,2014,534861,0.79,1212252
+Eastern and South-Eastern Asia,2015,572011,0.82,1280938
+Eastern and South-Eastern Asia,2016,627934,0.88,1354722
+Eastern and South-Eastern Asia,2017,656342,0.93,1429583
+Eastern and South-Eastern Asia,2018,704815,0.99,1517628
+Eastern and South-Eastern Asia,2019,762916,1.04,1608397
+Eastern and South-Eastern Asia,2020,836395,1.08,1679913
+Eastern and South-Eastern Asia,2021,844748,1.04,1572922
+Eastern and South-Eastern Asia,2022,851506,0.99,1592609
+Eastern and South-Eastern Asia,2023,860648,0.97,1641937
+Eastern and South-Eastern Asia,2024,928462,1.03,1732761
+Europe,1998,898233,3.85,529154
+Europe,1999,925080,3.79,547818
+Europe,2000,942009,3.68,561857
+Europe,2001,994219,3.65,585787
+Europe,2002,1036896,3.58,598836
+Europe,2003,1160212,3.81,622931
+Europe,2004,1177757,3.78,572329
+Europe,2005,1240089,3.86,593152
+Europe,2006,1276709,3.89,620973
+Europe,2007,1331288,4.0,650591
+Europe,2008,1431097,4.26,677337
+Europe,2009,1490865,4.42,717952
+Europe,2010,1601529,4.75,771872
+Europe,2011,1724048,5.18,826055
+Europe,2012,1762333,5.46,849334
+Europe,2013,1786764,5.71,866167
+Europe,2014,1877356,6.13,891916
+Europe,2015,1953179,6.59,920397
+Europe,2016,2034229,6.98,952964
+Europe,2017,2115366,7.3,989023
+Europe,2018,2214220,7.64,1011204
+Europe,2019,2299355,7.85,1005769
+Europe,2020,2635793,8.86,1024723
+Europe,2021,2626755,8.53,1037778
+Europe,2022,2835867,8.93,1047374
+Europe,2023,2982193,9.31,1069268
+Europe,2024,3007680,9.08,1071381
+Europe and Northern America,1998,1357205,3.59,600077
+Europe and Northern America,1999,1409551,3.58,622788
+Europe and Northern America,2000,1453698,3.63,639544
+Europe and Northern America,2001,1566083,3.64,671365
+Europe and Northern America,2002,1669534,3.62,692857
+Europe and Northern America,2003,1797102,3.73,718994
+Europe and Northern America,2004,1815337,3.68,669083
+Europe and Northern America,2005,1899443,3.77,695918
+Europe and Northern America,2006,1930018,3.74,727165
+Europe and Northern America,2007,2028835,3.86,761572
+Europe and Northern America,2008,2149120,4.03,787966
+Europe and Northern America,2009,2247106,4.14,831987
+Europe and Northern America,2010,2399431,4.4,887073
+Europe and Northern America,2011,2567604,4.71,944530
+Europe and Northern America,2012,2651071,4.94,970529
+Europe and Northern America,2013,2722593,5.15,990239
+Europe and Northern America,2014,2884244,5.56,1019037
+Europe and Northern America,2015,3032204,5.98,1052423
+Europe and Northern America,2016,3195284,6.39,1088917
+Europe and Northern America,2017,3310393,6.67,1126618
+Europe and Northern America,2018,3426151,6.92,1146916
+Europe and Northern America,2019,3555440,7.14,1157869
+Europe and Northern America,2020,3916483,7.79,1185261
+Europe and Northern America,2021,3772642,7.43,1189733
+Europe and Northern America,2022,4046328,7.87,1214880
+Europe and Northern America,2023,4328340,8.34,1241206
+Europe and Northern America,2024,4494581,8.39,1251684
+"Europe, Northern America, Australia and New Zealand",1998,1472554,3.72,611063
+"Europe, Northern America, Australia and New Zealand",1999,1533936,3.73,634176
+"Europe, Northern America, Australia and New Zealand",2000,1567672,3.75,651374
+"Europe, Northern America, Australia and New Zealand",2001,1698139,3.79,684025
+"Europe, Northern America, Australia and New Zealand",2002,1866885,3.89,706419
+"Europe, Northern America, Australia and New Zealand",2003,2011621,4.01,732446
+"Europe, Northern America, Australia and New Zealand",2004,2023713,3.95,684787
+"Europe, Northern America, Australia and New Zealand",2005,2117251,4.05,709464
+"Europe, Northern America, Australia and New Zealand",2006,2151639,4.01,741236
+"Europe, Northern America, Australia and New Zealand",2007,2273408,4.17,776340
+"Europe, Northern America, Australia and New Zealand",2008,2411320,4.36,802174
+"Europe, Northern America, Australia and New Zealand",2009,2543094,4.51,847014
+"Europe, Northern America, Australia and New Zealand",2010,2708540,4.78,902683
+"Europe, Northern America, Australia and New Zealand",2011,2871055,5.07,960593
+"Europe, Northern America, Australia and New Zealand",2012,2941654,5.27,987318
+"Europe, Northern America, Australia and New Zealand",2013,3013814,5.48,1007799
+"Europe, Northern America, Australia and New Zealand",2014,3199184,5.92,1036787
+"Europe, Northern America, Australia and New Zealand",2015,3383733,6.39,1070202
+"Europe, Northern America, Australia and New Zealand",2016,3584651,6.86,1107803
+"Europe, Northern America, Australia and New Zealand",2017,3744273,7.25,1145519
+"Europe, Northern America, Australia and New Zealand",2018,3923368,7.62,1165939
+"Europe, Northern America, Australia and New Zealand",2019,4117602,7.94,1177136
+"Europe, Northern America, Australia and New Zealand",2020,4418462,8.45,1204861
+"Europe, Northern America, Australia and New Zealand",2021,4181732,7.93,1207755
+"Europe, Northern America, Australia and New Zealand",2022,4453725,8.35,1233038
+"Europe, Northern America, Australia and New Zealand",2023,4831821,8.97,1259444
+"Europe, Northern America, Australia and New Zealand",2024,5119039,9.2,1270948
+Landlocked Developing Countries,1998,51053,2.46,118804
+Landlocked Developing Countries,1999,51053,2.46,123496
+Landlocked Developing Countries,2000,51579,2.23,130349
+Landlocked Developing Countries,2001,47679,1.89,140005
+Landlocked Developing Countries,2002,53476,1.89,160777
+Landlocked Developing Countries,2003,52798,1.73,167192
+Landlocked Developing Countries,2004,59589,1.79,173909
+Landlocked Developing Countries,2005,67340,1.92,189241
+Landlocked Developing Countries,2006,73751,1.93,201944
+Landlocked Developing Countries,2007,78814,1.95,227210
+Landlocked Developing Countries,2008,79280,1.85,272841
+Landlocked Developing Countries,2009,76801,1.69,272942
+Landlocked Developing Countries,2010,74814,1.57,300945
+Landlocked Developing Countries,2011,71275,1.44,330922
+Landlocked Developing Countries,2012,66045,1.28,313742
+Landlocked Developing Countries,2013,65948,1.23,350742
+Landlocked Developing Countries,2014,69083,1.26,407694
+Landlocked Developing Countries,2015,70515,1.27,447100
+Landlocked Developing Countries,2016,77575,1.43,493953
+Landlocked Developing Countries,2017,82412,1.48,504697
+Landlocked Developing Countries,2018,88896,1.56,556327
+Landlocked Developing Countries,2019,103256,1.72,613662
+Landlocked Developing Countries,2020,142548,2.24,676950
+Landlocked Developing Countries,2021,169398,2.53,712529
+Landlocked Developing Countries,2022,191069,2.92,759905
+Landlocked Developing Countries,2023,189626,2.44,773362
+Landlocked Developing Countries,2024,182255,2.22,857199
+Latin America and the Caribbean,1998,72258,0.71,129919
+Latin America and the Caribbean,1999,72471,0.66,132232
+Latin America and the Caribbean,2000,74904,0.64,143917
+Latin America and the Caribbean,2001,83747,0.67,159992
+Latin America and the Caribbean,2002,91222,0.68,176186
+Latin America and the Caribbean,2003,103527,0.72,193502
+Latin America and the Caribbean,2004,104758,0.69,190458
+Latin America and the Caribbean,2005,112065,0.69,200074
+Latin America and the Caribbean,2006,124090,0.99,206467
+Latin America and the Caribbean,2007,147226,0.78,228397
+Latin America and the Caribbean,2008,164234,0.8,244145
+Latin America and the Caribbean,2009,170060,0.8,257689
+Latin America and the Caribbean,2010,176657,0.8,272112
+Latin America and the Caribbean,2011,173217,0.75,274302
+Latin America and the Caribbean,2012,176471,0.74,276793
+Latin America and the Caribbean,2013,176256,0.72,276481
+Latin America and the Caribbean,2014,178892,0.7,286549
+Latin America and the Caribbean,2015,186349,0.71,301908
+Latin America and the Caribbean,2016,196742,0.72,312738
+Latin America and the Caribbean,2017,224350,0.8,345060
+Latin America and the Caribbean,2018,228776,0.8,374305
+Latin America and the Caribbean,2019,266981,0.92,401066
+Latin America and the Caribbean,2020,287327,0.98,426008
+Latin America and the Caribbean,2021,300352,0.99,425287
+Latin America and the Caribbean,2022,375061,1.21,458771
+Latin America and the Caribbean,2023,338582,1.06,464304
+Latin America and the Caribbean,2024,395468,1.21,498293
+Least Developed Countries,1998,,,124778
+Least Developed Countries,1999,,,127636
+Least Developed Countries,2000,,,134777
+Least Developed Countries,2001,36970,1.37,142968
+Least Developed Countries,2002,37506,1.32,155771
+Least Developed Countries,2003,37935,1.24,168755
+Least Developed Countries,2004,38988,1.22,169314
+Least Developed Countries,2005,40126,1.14,177595
+Least Developed Countries,2006,41586,1.06,189347
+Least Developed Countries,2007,42536,0.99,200914
+Least Developed Countries,2008,48749,1.0,212114
+Least Developed Countries,2009,59081,1.04,228374
+Least Developed Countries,2010,68224,1.05,240253
+Least Developed Countries,2011,75452,1.07,260170
+Least Developed Countries,2012,86159,1.16,257462
+Least Developed Countries,2013,95213,1.21,287523
+Least Developed Countries,2014,98661,1.21,328508
+Least Developed Countries,2015,103241,1.2,349532
+Least Developed Countries,2016,96339,1.06,384545
+Least Developed Countries,2017,99775,1.06,401241
+Least Developed Countries,2018,103766,1.02,422541
+Least Developed Countries,2019,106427,0.97,465075
+Least Developed Countries,2020,110146,1.0,495576
+Least Developed Countries,2021,114945,1.01,522492
+Least Developed Countries,2022,117265,0.99,560745
+Least Developed Countries,2023,131216,1.05,614719
+Least Developed Countries,2024,,,691388
+Northern Africa,1998,,,81718
+Northern Africa,1999,,,82340
+Northern Africa,2000,,,86418
+Northern Africa,2001,,,90784
+Northern Africa,2002,39136,0.96,99899
+Northern Africa,2003,39225,0.98,108255
+Northern Africa,2004,42472,0.98,104501
+Northern Africa,2005,43398,0.95,102215
+Northern Africa,2006,47884,1.01,105419
+Northern Africa,2007,50214,1.02,102537
+Northern Africa,2008,55657,1.08,105108
+Northern Africa,2009,60743,1.13,109241
+Northern Africa,2010,66362,1.21,114104
+Northern Africa,2011,64952,1.25,117143
+Northern Africa,2012,64279,1.21,120311
+Northern Africa,2013,67582,1.18,115386
+Northern Africa,2014,76327,1.3,125003
+Northern Africa,2015,79282,1.25,132793
+Northern Africa,2016,81605,1.26,144964
+Northern Africa,2017,81958,1.21,155994
+Northern Africa,2018,77628,1.07,166513
+Northern Africa,2019,76021,1.04,175052
+Northern Africa,2020,75343,0.98,192357
+Northern Africa,2021,93304,1.2,209990
+Northern Africa,2022,109778,1.4,228254
+Northern Africa,2023,125214,1.52,245438
+Northern Africa,2024,166973,1.94,255396
+Northern Africa and Western Asia,1998,174016,2.74,237634
+Northern Africa and Western Asia,1999,173691,2.51,236204
+Northern Africa and Western Asia,2000,171278,2.33,250380
+Northern Africa and Western Asia,2001,175737,2.29,263581
+Northern Africa and Western Asia,2002,181247,2.21,275243
+Northern Africa and Western Asia,2003,181342,2.11,288181
+Northern Africa and Western Asia,2004,187676,2.04,286916
+Northern Africa and Western Asia,2005,190395,1.94,295982
+Northern Africa and Western Asia,2006,201049,1.94,304434
+Northern Africa and Western Asia,2007,216650,2.0,317201
+Northern Africa and Western Asia,2008,237343,2.09,342694
+Northern Africa and Western Asia,2009,260240,2.14,366660
+Northern Africa and Western Asia,2010,281107,2.14,393806
+Northern Africa and Western Asia,2011,296497,2.23,423146
+Northern Africa and Western Asia,2012,317553,2.21,448797
+Northern Africa and Western Asia,2013,381918,2.45,471340
+Northern Africa and Western Asia,2014,422202,2.54,529615
+Northern Africa and Western Asia,2015,486598,2.74,566332
+Northern Africa and Western Asia,2016,544616,2.92,613202
+Northern Africa and Western Asia,2017,585017,3.01,619066
+Northern Africa and Western Asia,2018,629654,3.09,652746
+Northern Africa and Western Asia,2019,665924,3.2,676952
+Northern Africa and Western Asia,2020,700015,3.25,715286
+Northern Africa and Western Asia,2021,763333,3.46,779224
+Northern Africa and Western Asia,2022,827543,3.71,846206
+Northern Africa and Western Asia,2023,941364,4.31,886027
+Northern Africa and Western Asia,2024,1059721,4.68,918352
+Northern America,1998,458972,3.17,70923
+Northern America,1999,484471,3.23,74970
+Northern America,2000,511689,3.55,77687
+Northern America,2001,571864,3.62,85578
+Northern America,2002,632638,3.68,94021
+Northern America,2003,636890,3.58,96063
+Northern America,2004,637580,3.5,96754
+Northern America,2005,659354,3.61,102766
+Northern America,2006,653309,3.46,106192
+Northern America,2007,697548,3.62,110981
+Northern America,2008,718023,3.65,110629
+Northern America,2009,756241,3.68,114035
+Northern America,2010,797903,3.83,115201
+Northern America,2011,843556,3.98,118475
+Northern America,2012,888739,4.15,121195
+Northern America,2013,935829,4.35,124072
+Northern America,2014,1006888,4.73,127121
+Northern America,2015,1079025,5.11,132026
+Northern America,2016,1161056,5.56,135953
+Northern America,2017,1195027,5.79,137595
+Northern America,2018,1211931,5.89,135712
+Northern America,2019,1256085,6.11,152100
+Northern America,2020,1280691,6.24,160538
+Northern America,2021,1145887,5.74,151955
+Northern America,2022,1210461,6.15,167506
+Northern America,2023,1346147,6.77,171938
+Northern America,2024,1486901,7.27,180303
+Oceania,1998,120029,6.76,19154
+Oceania,1999,129054,7.27,19561
+Oceania,2000,118676,6.68,20396
+Oceania,2001,136754,7.52,21441
+Oceania,2002,202045,10.86,22867
+Oceania,2003,219209,11.5,22252
+Oceania,2004,213062,11.02,24239
+Oceania,2005,223298,11.43,22954
+Oceania,2006,227915,11.52,24227
+Oceania,2007,251671,12.46,25809
+Oceania,2008,270103,12.98,25916
+Oceania,2009,303886,14.16,27053
+Oceania,2010,317003,14.59,27847
+Oceania,2011,311341,14.28,27872
+Oceania,2012,298469,13.6,28719
+Oceania,2013,299113,13.53,29625
+Oceania,2014,322839,14.46,30261
+Oceania,2015,359434,15.93,30016
+Oceania,2016,397278,17.42,31580
+Oceania,2017,441799,20.67,31626
+Oceania,2018,505172,24.82,31733
+Oceania,2019,570180,26.66,32029
+Oceania,2020,509916,24.21,32000
+Oceania,2021,417072,20.12,29878
+Oceania,2022,415397,20.92,30135
+Oceania,2023,511453,25.08,31646
+Oceania,2024,632432,29.08,37021
+Oceania (excluding Australia and New Zealand),1998,4680,18.58,8168
+Oceania (excluding Australia and New Zealand),1999,4669,17.75,8173
+Oceania (excluding Australia and New Zealand),2000,,,8566
+Oceania (excluding Australia and New Zealand),2001,,,8781
+Oceania (excluding Australia and New Zealand),2002,,,9305
+Oceania (excluding Australia and New Zealand),2003,4690,,8800
+Oceania (excluding Australia and New Zealand),2004,4686,,8535
+Oceania (excluding Australia and New Zealand),2005,5490,,9408
+Oceania (excluding Australia and New Zealand),2006,6294,,10156
+Oceania (excluding Australia and New Zealand),2007,7098,,11041
+Oceania (excluding Australia and New Zealand),2008,7903,,11708
+Oceania (excluding Australia and New Zealand),2009,7898,,12026
+Oceania (excluding Australia and New Zealand),2010,,,12237
+Oceania (excluding Australia and New Zealand),2011,,,11809
+Oceania (excluding Australia and New Zealand),2012,,,11930
+Oceania (excluding Australia and New Zealand),2013,,,12065
+Oceania (excluding Australia and New Zealand),2014,,,12511
+Oceania (excluding Australia and New Zealand),2015,,,12237
+Oceania (excluding Australia and New Zealand),2016,,,12694
+Oceania (excluding Australia and New Zealand),2017,,,12725
+Oceania (excluding Australia and New Zealand),2018,,,12710
+Oceania (excluding Australia and New Zealand),2019,,,12762
+Oceania (excluding Australia and New Zealand),2020,,,12400
+Oceania (excluding Australia and New Zealand),2021,,,11856
+Oceania (excluding Australia and New Zealand),2022,,,11977
+Oceania (excluding Australia and New Zealand),2023,,,13408
+Oceania (excluding Australia and New Zealand),2024,,,17757
+Small Island Developing States,1998,,,75653
+Small Island Developing States,1999,,,79291
+Small Island Developing States,2000,,,76978
+Small Island Developing States,2001,,,82535
+Small Island Developing States,2002,,,88560
+Small Island Developing States,2003,,,93101
+Small Island Developing States,2004,82884,6.32,90032
+Small Island Developing States,2005,84885,5.99,89940
+Small Island Developing States,2006,86897,5.23,92270
+Small Island Developing States,2007,100111,5.34,96304
+Small Island Developing States,2008,104673,5.06,96024
+Small Island Developing States,2009,115354,5.45,99141
+Small Island Developing States,2010,115491,5.69,101071
+Small Island Developing States,2011,118658,6.14,100789
+Small Island Developing States,2012,111500,6.11,101355
+Small Island Developing States,2013,105794,6.36,100393
+Small Island Developing States,2014,102472,6.38,100205
+Small Island Developing States,2015,101337,6.39,100521
+Small Island Developing States,2016,102375,6.42,103774
+Small Island Developing States,2017,103150,6.08,104395
+Small Island Developing States,2018,103004,6.11,105540
+Small Island Developing States,2019,104824,6.19,108069
+Small Island Developing States,2020,106001,6.23,111793
+Small Island Developing States,2021,111283,6.55,111439
+Small Island Developing States,2022,160154,9.74,110582
+Small Island Developing States,2023,119806,7.34,118141
+Small Island Developing States,2024,128983,8.14,123152
+South-Eastern Asia,1998,51711,0.64,154602
+South-Eastern Asia,1999,52064,0.57,155119
+South-Eastern Asia,2000,67293,0.72,144482
+South-Eastern Asia,2001,64805,0.67,153383
+South-Eastern Asia,2002,78212,0.78,165356
+South-Eastern Asia,2003,83144,0.8,171438
+South-Eastern Asia,2004,75594,0.7,162268
+South-Eastern Asia,2005,78022,0.69,162769
+South-Eastern Asia,2006,83363,0.72,168188
+South-Eastern Asia,2007,92548,0.76,184359
+South-Eastern Asia,2008,104749,0.8,199190
+South-Eastern Asia,2009,138199,1.0,217464
+South-Eastern Asia,2010,148108,1.02,225930
+South-Eastern Asia,2011,155636,1.01,229679
+South-Eastern Asia,2012,146287,0.9,230937
+South-Eastern Asia,2013,172742,1.03,239589
+South-Eastern Asia,2014,199013,1.13,247470
+South-Eastern Asia,2015,216471,1.18,269457
+South-Eastern Asia,2016,237579,1.24,294665
+South-Eastern Asia,2017,212930,1.14,306947
+South-Eastern Asia,2018,203478,1.13,328171
+South-Eastern Asia,2019,196587,1.07,355182
+South-Eastern Asia,2020,207115,1.08,373561
+South-Eastern Asia,2021,215960,1.08,354566
+South-Eastern Asia,2022,233787,1.11,357775
+South-Eastern Asia,2023,248390,1.15,379449
+South-Eastern Asia,2024,286581,1.29,417968
+Southern Asia,1998,,,114725
+Southern Asia,1999,9711,0.09,116635
+Southern Asia,2000,9711,0.08,125921
+Southern Asia,2001,10514,0.08,148248
+Southern Asia,2002,10868,0.08,176505
+Southern Asia,2003,10492,0.07,200267
+Southern Asia,2004,10971,0.07,217828
+Southern Asia,2005,14908,0.09,235742
+Southern Asia,2006,16554,0.09,243073
+Southern Asia,2007,19085,0.09,274839
+Southern Asia,2008,21952,0.09,310687
+Southern Asia,2009,26055,0.1,351720
+Southern Asia,2010,31190,0.11,369081
+Southern Asia,2011,35755,0.1,378410
+Southern Asia,2012,37036,0.1,369435
+Southern Asia,2013,46473,0.12,389666
+Southern Asia,2014,55720,0.14,446653
+Southern Asia,2015,61661,0.15,503069
+Southern Asia,2016,70013,0.17,578378
+Southern Asia,2017,74701,0.17,630912
+Southern Asia,2018,73995,0.17,690332
+Southern Asia,2019,76937,0.17,790414
+Southern Asia,2020,81783,0.17,879839
+Southern Asia,2021,146545,0.29,908689
+Southern Asia,2022,186043,0.36,1076938
+Southern Asia,2023,185234,0.34,1367019
+Southern Asia,2024,185234,0.34,1584964
+Sub-Saharan Africa,1998,64346,2.9,177182
+Sub-Saharan Africa,1999,83622,3.58,184032
+Sub-Saharan Africa,2000,94638,3.6,199539
+Sub-Saharan Africa,2001,,,214680
+Sub-Saharan Africa,2002,,,234449
+Sub-Saharan Africa,2003,,,254012
+Sub-Saharan Africa,2004,102361,2.69,257241
+Sub-Saharan Africa,2005,102536,2.48,266248
+Sub-Saharan Africa,2006,106815,2.46,276031
+Sub-Saharan Africa,2007,114358,2.48,288921
+Sub-Saharan Africa,2008,125687,2.54,299422
+Sub-Saharan Africa,2009,125864,2.33,313145
+Sub-Saharan Africa,2010,140417,2.38,325799
+Sub-Saharan Africa,2011,152659,2.41,347114
+Sub-Saharan Africa,2012,144104,2.13,320841
+Sub-Saharan Africa,2013,153774,2.14,327965
+Sub-Saharan Africa,2014,161700,2.14,362367
+Sub-Saharan Africa,2015,169404,2.15,386297
+Sub-Saharan Africa,2016,163080,2.03,405882
+Sub-Saharan Africa,2017,165423,1.98,408482
+Sub-Saharan Africa,2018,169899,1.95,409504
+Sub-Saharan Africa,2019,173744,1.93,425312
+Sub-Saharan Africa,2020,169823,1.79,454899
+Sub-Saharan Africa,2021,170663,1.73,487736
+Sub-Saharan Africa,2022,165492,1.6,532606
+Sub-Saharan Africa,2023,186332,1.72,599340
+Sub-Saharan Africa,2024,185196,1.67,621189
+Western Asia,1998,135272,4.11,155916
+Western Asia,1999,134947,3.84,153864
+Western Asia,2000,132185,3.47,163962
+Western Asia,2001,136865,3.49,172797
+Western Asia,2002,142112,3.44,175344
+Western Asia,2003,142117,3.1,179926
+Western Asia,2004,145204,2.98,182415
+Western Asia,2005,146997,2.82,193767
+Western Asia,2006,153165,2.73,199015
+Western Asia,2007,166437,2.8,214664
+Western Asia,2008,181686,2.93,237586
+Western Asia,2009,199497,2.95,257419
+Western Asia,2010,214745,2.82,279702
+Western Asia,2011,231545,2.85,306003
+Western Asia,2012,253274,2.81,328486
+Western Asia,2013,314336,3.18,355954
+Western Asia,2014,345875,3.22,404612
+Western Asia,2015,407317,3.57,433539
+Western Asia,2016,463011,3.82,468238
+Western Asia,2017,503059,3.96,463072
+Western Asia,2018,552026,4.21,486233
+Western Asia,2019,589903,4.36,501900
+Western Asia,2020,624672,4.51,522929
+Western Asia,2021,670029,4.69,569234
+Western Asia,2022,717765,4.96,617952
+Western Asia,2023,816150,6.0,640589
+Western Asia,2024,892748,6.36,662956
+World,1998,1974909,2.19,1974909
+World,1999,2056929,2.15,2056929
+World,2000,2123549,2.1,2123549
+World,2001,2262208,2.08,2262208
+World,2002,2483423,2.1,2483423
+World,2003,2662281,2.11,2662281
+World,2004,2687956,2.01,2687956
+World,2005,2814789,2.01,2814789
+World,2006,2902702,2.03,2902702
+World,2007,3108419,1.99,3108419
+World,2008,3333674,2.02,3333674
+World,2009,3555376,2.05,3555376
+World,2010,3801209,2.09,3801209
+World,2011,4020087,2.1,4020087
+World,2012,4103191,2.08,4103191
+World,2013,4300552,2.14,4300552
+World,2014,4585436,2.15,4585436
+World,2015,4893093,2.24,4893093
+World,2016,5224711,2.36,5224711
+World,2017,5490004,2.46,5490004
+World,2018,5772423,2.56,5772423
+World,2019,6118761,2.64,6118761
+World,2020,6584518,2.76,6584518
+World,2021,6521477,2.63,6521477
+World,2022,6991381,2.73,6991381
+World,2023,7464912,2.83,7464912
+World,2024,7980289,2.95,7980289

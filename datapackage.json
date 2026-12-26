@@ -1,0 +1,970 @@
+{
+  "name": "international-students-by-country",
+  "title": "International Students by Country",
+  "description": "Nearly a third of university and college students in Australia came from abroad in 2024, twice the share in 2015. International students by host country and country of origin, in numbers and as a share of all students, since 1998.",
+  "keywords": [
+    "international students by country",
+    "international students statistics",
+    "number of international students",
+    "foreign students by country",
+    "countries with the most international students",
+    "students studying abroad by country",
+    "Indian students abroad",
+    "Chinese students abroad",
+    "international students in Australia"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UNESCO Institute for Statistics data API: inbound mobility rate (MSEP.5T8)",
+      "path": "https://api.uis.unesco.org/api/public/data/indicators?indicator=MSEP.5T8"
+    },
+    {
+      "title": "UNESCO Institute for Statistics data API: total inbound internationally mobile students (26637) and students by country of origin",
+      "path": "https://api.uis.unesco.org/api/public/data/indicators?indicator=26637"
+    },
+    {
+      "title": "UNESCO Institute for Statistics data API: outbound internationally mobile students (OE.5T8.40510)",
+      "path": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OE.5T8.40510"
+    },
+    {
+      "title": "UNESCO Institute for Statistics data API: enrolment in tertiary education (25053)",
+      "path": "https://api.uis.unesco.org/api/public/data/indicators?indicator=25053"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "maxLagDays": 400,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "international-students-by-country": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.1
+        },
+        "students-abroad-by-country": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.1
+        },
+        "students-by-host-and-origin": {
+          "key": [
+            "host_code",
+            "origin",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.1
+        },
+        "world-and-regions": {
+          "key": [
+            "region",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.1
+        },
+        "left-out": {
+          "minRatio": 0.1
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "international-students-by-country",
+      "path": "data/international-students-by-country.csv",
+      "title": "International students by host country each year since 1998",
+      "description": "Number and share of all students. Countries report in some years and not others.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory. A few of UIS's formal names are shortened."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 code, as UIS uses it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year, as UIS dates it. For a school year that spans two calendar years this is normally the later one."
+          },
+          {
+            "name": "international_students",
+            "type": "integer",
+            "description": "Students from abroad enrolled in tertiary education (ISCED levels 5 to 8: universities, colleges and higher vocational courses). Blank where UIS gives only the share."
+          },
+          {
+            "name": "all_students",
+            "type": "integer",
+            "description": "All students enrolled in tertiary education, from home and abroad. Blank where UIS gives none."
+          },
+          {
+            "name": "international_share",
+            "type": "number",
+            "description": "International students as a percentage of all students. Blank where UIS gives only the number."
+          },
+          {
+            "name": "estimate",
+            "type": "string",
+            "description": "\"national estimate\" or \"UIS estimate\" where UIS marks the figure as one; blank otherwise."
+          }
+        ]
+      }
+    },
+    {
+      "name": "students-abroad-by-country",
+      "path": "data/students-abroad-by-country.csv",
+      "title": "Students studying abroad by home country each year since 1998",
+      "description": "Counted from what host countries report, with UIS's estimates for gaps.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory. A few of UIS's formal names are shortened."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 code, as UIS uses it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year, as UIS dates it. For a school year that spans two calendar years this is normally the later one."
+          },
+          {
+            "name": "students_abroad",
+            "type": "integer",
+            "description": "Tertiary students from this country enrolled in other countries."
+          },
+          {
+            "name": "estimate",
+            "type": "string",
+            "description": "\"national estimate\" or \"UIS estimate\" where UIS marks the figure as one; blank otherwise."
+          }
+        ]
+      }
+    },
+    {
+      "name": "students-by-host-and-origin",
+      "path": "data/students-by-host-and-origin.csv",
+      "title": "Where each country's international students come from, each year since 1998",
+      "description": "One row per host, origin and year with at least one student. Pairs with none, or not reported, are left out.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "host_code",
+          "origin",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "host",
+            "type": "string",
+            "description": "Country where the students are enrolled."
+          },
+          {
+            "name": "host_code",
+            "type": "string",
+            "description": "Three-letter code of the host."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year, as UIS dates it. For a school year that spans two calendar years this is normally the later one."
+          },
+          {
+            "name": "origin",
+            "type": "string",
+            "description": "Country the students come from, or \"Unknown\" with the continent."
+          },
+          {
+            "name": "origin_code",
+            "type": "string",
+            "description": "Three-letter code of the country of origin. Blank where the origin is unknown."
+          },
+          {
+            "name": "students",
+            "type": "integer",
+            "description": "Tertiary students from the origin enrolled in the host."
+          },
+          {
+            "name": "estimate",
+            "type": "string",
+            "description": "\"national estimate\" or \"UIS estimate\" where UIS marks the figure as one; blank otherwise."
+          }
+        ]
+      }
+    },
+    {
+      "name": "world-and-regions",
+      "path": "data/world-and-regions.csv",
+      "title": "International students in the world and UN regions each year since 1998",
+      "description": "UIS's own totals. They are higher than the sum of the country rows, because not every country reports every year.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, or a region used for the UN's Sustainable Development Goals. Regions overlap, so don't add them up."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year, as UIS dates it. For a school year that spans two calendar years this is normally the later one."
+          },
+          {
+            "name": "international_students",
+            "type": "integer",
+            "description": "International students enrolled in the region."
+          },
+          {
+            "name": "international_share",
+            "type": "number",
+            "description": "International students as a percentage of all tertiary students in the region."
+          },
+          {
+            "name": "students_abroad",
+            "type": "integer",
+            "description": "Students from the region enrolled in other countries, inside or outside the region."
+          }
+        ]
+      }
+    },
+    {
+      "name": "left-out",
+      "path": "data/left-out.csv",
+      "title": "Figures left out of the country file because home students were counted as international",
+      "description": "UIS's published figures, unchanged.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory. A few of UIS's formal names are shortened."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 code, as UIS uses it."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year, as UIS dates it. For a school year that spans two calendar years this is normally the later one."
+          },
+          {
+            "name": "international_students",
+            "type": "integer",
+            "description": "International students, as UIS publishes it."
+          },
+          {
+            "name": "international_share",
+            "type": "number",
+            "description": "Share of all students in percent, as UIS publishes it."
+          },
+          {
+            "name": "from_own_country",
+            "type": "integer",
+            "description": "How many of them UIS lists as coming from the host country itself. Blank where UIS gives none."
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why the row was left out."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "international-share",
+      "title": "Nearly a third of students in Australia came from abroad in 2024, twice the share in 2015",
+      "description": "Students from abroad as a percentage of all university and college students. Australia went from 15% in 2015 to 32% in 2024, and Canada from 2% in 1998 to 25%. The United Kingdom was at 23%, just below its 2023 peak. Lines break where UNESCO has no figure; Australia's starts in 2015.",
+      "resources": [
+        "international-students-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "left": 5,
+          "right": 10,
+          "top": 5,
+          "bottom": 5
+        },
+        "transform": [
+          {
+            "filter": "indexof([\"AUS\", \"CAN\", \"GBR\", \"DEU\", \"FRA\"], datum.country_code) >= 0"
+          },
+          {
+            "filter": "isValid(datum.international_share) && datum.international_share !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.international_share)",
+            "as": "v"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "yr",
+                "as": "before"
+              }
+            ],
+            "groupby": [
+              "country_code"
+            ],
+            "sort": [
+              {
+                "field": "yr"
+              }
+            ]
+          },
+          {
+            "calculate": "isValid(datum.before) && datum.yr - datum.before > 1 ? 1 : 0",
+            "as": "gap"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "gap",
+                "as": "part"
+              }
+            ],
+            "frame": [
+              null,
+              0
+            ],
+            "groupby": [
+              "country_code"
+            ],
+            "sort": [
+              {
+                "field": "yr"
+              }
+            ]
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ],
+            "groupby": [
+              "country_code"
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 6,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students from abroad, % of all students",
+                  "labelExpr": "datum.value + '%'",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country_code",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "AUS",
+                    "CAN",
+                    "GBR",
+                    "DEU",
+                    "FRA"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#8b929d",
+                    "#8b929d",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "detail": [
+                {
+                  "field": "part",
+                  "type": "nominal"
+                }
+              ],
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Share from abroad, %",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              },
+              {
+                "calculate": "(datum.country_code == 'GBR' ? 'UK' : datum.country) + ' ' + format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 6,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students from abroad, % of all students",
+                  "labelExpr": "datum.value + '%'",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country_code",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "AUS",
+                    "CAN",
+                    "GBR",
+                    "DEU",
+                    "FRA"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#8b929d",
+                    "#8b929d",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "highest-shares",
+      "title": "Seven in ten students in the United Arab Emirates were from abroad in 2025, the highest share of any large student body",
+      "description": "Students from abroad as a percentage of all students, latest year for each country in brackets, for countries with at least 100,000 students. The UAE is at 70%, Australia 32% and Hong Kong 30%, where nine in ten come from mainland China. Smaller places such as Macao (76%) and Luxembourg (51%) are not shown.",
+      "resources": [
+        "international-students-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "filter": "isValid(datum.international_share) && datum.international_share !== '' && isValid(datum.all_students) && datum.all_students !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.international_share)",
+            "as": "v"
+          },
+          {
+            "calculate": "toNumber(datum.all_students)",
+            "as": "n"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "newest"
+              }
+            ]
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ],
+            "groupby": [
+              "country_code"
+            ]
+          },
+          {
+            "filter": "datum.yr == datum.last && datum.yr >= datum.newest - 5 && datum.n >= 100000"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 12"
+          },
+          {
+            "calculate": "format(datum.v, '.0f') + '% (' + datum.yr + ')'",
+            "as": "lab"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.7
+              }
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": null,
+                  "labelLimit": 140,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students from abroad, % of all students",
+                  "labelExpr": "datum.value + '%'",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    100
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.rank == 1",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Share from abroad, %",
+                  "format": ".1f"
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "All students",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": null,
+                  "labelLimit": 140,
+                  "ticks": false,
+                  "domain": false
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students from abroad, % of all students",
+                  "labelExpr": "datum.value + '%'",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    100
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "india-and-china-abroad",
+      "title": "India had 950,000 students abroad in 2024, nearly five times as many as in 2013",
+      "description": "Students from India and China enrolled in other countries. India went from 195,000 in 2013 to 950,000 in 2024, while China's total has hardly moved since 2020, at about 1.1 million. Together they make up a quarter of the world's 8 million international students. India's figures are UNESCO estimates.",
+      "resources": [
+        "students-abroad-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "filter": "datum.country_code == 'IND' || datum.country_code == 'CHN'"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.students_abroad)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "count",
+                "as": "both"
+              }
+            ],
+            "groupby": [
+              "yr"
+            ]
+          },
+          {
+            "filter": "datum.both == 2"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ],
+            "groupby": [
+              "country_code"
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 6,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students studying abroad",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country_code",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "IND",
+                    "CHN"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "From"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Students abroad",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 6,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Students studying abroad",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 6
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country_code",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "IND",
+                    "CHN"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "text": {
+                "field": "country",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
