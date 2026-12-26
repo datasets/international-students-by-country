@@ -11,9 +11,9 @@ UNESCO Institute for Statistics (UIS) data API responses, retrieved 26 December 
 ## Flags and changes
 
 - UIS sends "NA" (not applicable) as 0; those are left out. "NIL" means zero and is kept as 0 in the country file. In the origin file zeros are dropped.
-- 15 country-years are left out because home students are counted as international; UIS's figures are in `data/left-out.csv`. The rule: people from the host country are a quarter or more of its listed origins, or the share is 100% or more.
+- 15 country-years are left out because they can't be right: home students counted as international, or a share of 100% or more; UIS's figures are in `data/left-out.csv`. The rule: people from the host country are a quarter or more of its listed origins, or the share is 100% or more.
 - For about 30 country-years (mostly Aruba and Brunei) the share UIS publishes differs from its number divided by its enrolment. Both are kept as published.
-- Which calendar year UIS gives a school year that spans two is not stated in the API; the later one is our understanding, not checked against a UIS document.
+- Which calendar year UIS gives a school year that spans two is not stated in the API; the later one is our reading. It fits the United Kingdom, whose fall in 2023/24 appears as 2024.
 
 | File | URL (after https://api.uis.unesco.org/api/public/) | sha256 |
 |---|---|---|

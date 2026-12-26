@@ -33,7 +33,7 @@ ESTIMATE = {None: "", "UIS_EST": "UIS estimate", "NAT_EST": "national estimate"}
 # UIS's formal names, shortened to the everyday ones
 SHORT = {
     "BOL": "Bolivia", "BRN": "Brunei", "COD": "DR Congo", "COG": "Congo", "FSM": "Micronesia", "GBR": "United Kingdom",
-    "HKG": "Hong Kong", "IRN": "Iran", "KOR": "South Korea", "LAO": "Laos", "MAC": "Macao", "MDA": "Moldova", "NLD": "Netherlands",
+    "HKG": "Hong Kong", "IRN": "Iran", "KOR": "South Korea", "LAO": "Laos", "MAC": "Macao", "MDA": "Moldova", "NRU": "Nauru", "NLD": "Netherlands",
     "PRK": "North Korea", "PSE": "Palestine", "RUS": "Russia", "SYR": "Syria", "TUR": "Turkey", "TZA": "Tanzania",
     "USA": "United States", "VEN": "Venezuela", "VNM": "Vietnam",
 }

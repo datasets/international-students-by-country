@@ -1,7 +1,7 @@
 {
   "name": "international-students-by-country",
   "title": "International Students by Country",
-  "description": "Nearly a third of university and college students in Australia came from abroad in 2024, twice the share in 2015. International students by host country and country of origin, in numbers and as a share of all students, since 1998.",
+  "description": "Nearly a third of university, college and vocational students in Australia came from abroad in 2024, twice the share in 2015. International students by host country and country of origin, in numbers and as a share of all students, since 1998.",
   "keywords": [
     "international students by country",
     "international students statistics",
@@ -141,7 +141,7 @@
       "name": "students-abroad-by-country",
       "path": "data/students-abroad-by-country.csv",
       "title": "Students studying abroad by home country each year since 1998",
-      "description": "Counted from what host countries report, with UIS's estimates for gaps.",
+      "description": "Counted from what host countries report, with UIS's estimates for gaps. Samoa's 2024 figure wrongly includes students in Samoa itself.",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -274,8 +274,8 @@
     {
       "name": "left-out",
       "path": "data/left-out.csv",
-      "title": "Figures left out of the country file because home students were counted as international",
-      "description": "UIS's published figures, unchanged.",
+      "title": "Figures left out of the country file because they can't be right",
+      "description": "Home students were counted as international, or the share was 100% or more. UIS's published figures, unchanged.",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -327,7 +327,7 @@
     {
       "name": "international-share",
       "title": "Nearly a third of students in Australia came from abroad in 2024, twice the share in 2015",
-      "description": "Students from abroad as a percentage of all university and college students. Australia went from 15% in 2015 to 32% in 2024, and Canada from 2% in 1998 to 25%. The United Kingdom was at 23%, just below its 2023 peak. Lines break where UNESCO has no figure; Australia's starts in 2015.",
+      "description": "Students from abroad as a percentage of all university and college students. Australia went from 15% in 2015 to 32% in 2024, and Canada from 2% in 1998 to 25%. The United Kingdom was at 23%, just below its 2023 peak. Vocational colleges are counted too. Lines break where UNESCO has no figure; Australia's starts in 2015, and the short line on the left is Canada.",
       "resources": [
         "students-by-host-country"
       ],
@@ -576,8 +576,8 @@
     },
     {
       "name": "highest-shares",
-      "title": "Seven in ten students in the United Arab Emirates were from abroad in 2025, the highest share of any large student body",
-      "description": "Students from abroad as a percentage of all students, latest year for each country in brackets, for countries with at least 100,000 students. The UAE is at 70%, Australia 32% and Hong Kong 30%, where nine in ten come from mainland China. Smaller places such as Macao (76%) and Luxembourg (51%) are not shown.",
+      "title": "Four in ten students in Singapore come from abroad, and three in ten in Australia and Hong Kong",
+      "description": "Students from abroad as a percentage of all students, latest year in brackets, for countries and territories with at least 100,000 students. The United Arab Emirates' 70% probably includes many foreign residents who grew up there. In Hong Kong nine in ten come from mainland China. Singapore's share is worked out from its own numbers, because UNESCO gives none.",
       "resources": [
         "students-by-host-country"
       ],
@@ -592,14 +592,14 @@
         "height": 330,
         "transform": [
           {
-            "filter": "isValid(datum.international_share) && datum.international_share !== '' && isValid(datum.all_students) && datum.all_students !== ''"
+            "filter": "isValid(datum.all_students) && datum.all_students !== '' && ((isValid(datum.international_share) && datum.international_share !== '') || (isValid(datum.international_students) && datum.international_students !== ''))"
           },
           {
             "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
             "as": "yr"
           },
           {
-            "calculate": "toNumber(datum.international_share)",
+            "calculate": "isValid(datum.international_share) && datum.international_share !== '' ? toNumber(datum.international_share) : 100 * toNumber(datum.international_students) / toNumber(datum.all_students)",
             "as": "v"
           },
           {
@@ -694,7 +694,7 @@
               },
               "color": {
                 "condition": {
-                  "test": "datum.rank == 1",
+                  "test": "indexof(['SGP','AUS','HKG'], datum.country_code) >= 0",
                   "value": "#111827"
                 },
                 "value": "#8b929d"
@@ -778,7 +778,7 @@
     {
       "name": "india-and-china-abroad",
       "title": "India had 950,000 students abroad in 2024, nearly five times as many as in 2013",
-      "description": "Students from India and China enrolled in other countries. India went from 195,000 in 2013 to 950,000 in 2024, while China's total has hardly moved since 2020, at about 1.1 million. Together they make up a quarter of the world's 8 million international students. India's figures are UNESCO estimates.",
+      "description": "Students from India and China enrolled in other countries. India went from 195,000 in 2013 to 950,000 in 2024, while China's total has hardly moved since 2020, at about 1.1 million. Together they make up a quarter of the world's 8 million international students. Almost all of India's figures are UNESCO estimates.",
       "resources": [
         "students-abroad-by-country"
       ],

@@ -4,7 +4,7 @@ url: https://datahub.io/core/international-students-by-country
 image: chart.png
 alt: "Chart: nearly a third of students in Australia came from abroad in 2024, twice the share in 2015. Lines for Australia, Canada, the UK, Germany and France since 1998 (UNESCO Institute for Statistics)."
 utm_campaign: international_students_by_country
-factcheck: PENDING
+factcheck: 2026-12-26, fresh agent (opus), every row compared with UNESCO; fixes applied
 ---
 
 # Promotion pack: international-students-by-country
@@ -21,7 +21,7 @@ Post (own channels):
 
 Credit: UNESCO Institute for Statistics.
 
-Never: say the UAE's students all moved there to study (some may be long-term residents); say Australia's rise is only from more overseas students (home students fell too); rank tiny states; compare across countries without saying definitions differ; say UNESCO endorses this page.
+Never: lead on the UAE's 70% (it probably includes many foreign residents who grew up there); say Australia's rise is only from more overseas students (home students fell too, and vocational colleges are counted); rank tiny states; compare across countries without saying definitions differ; say UNESCO endorses this page.
 
 Companion story angle: Which universities would be in trouble if Indian students stopped coming?
 
