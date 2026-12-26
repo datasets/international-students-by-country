@@ -10,7 +10,7 @@ Nearly a third of university and college students in Australia came from abroad 
 
 ## Data
 
-- `international-students-by-country.csv`: international students, all students and the share, by host country and year.
+- `students-by-host-country.csv`: international students, all students and the share, by host country and year.
 - `students-abroad-by-country.csv`: students studying abroad, by home country and year.
 - `students-by-host-and-origin.csv`: how many students each host has from each country of origin, by year. Pairs with none, or not reported, are left out.
 - `world-and-regions.csv`: UNESCO's totals for the world and UN regions.
@@ -20,13 +20,13 @@ Nearly a third of university and college students in Australia came from abroad 
 
 ## Caveats
 
-- **Countries don't all count the same way.** UNESCO asks where students went to school before, but accepts residence or, as a last resort, citizenship. Where citizenship is used, people who grew up in the country can count as international. UNESCO doesn't say which countries do this, so treat very high shares, such as the United Arab Emirates' 70%, with care.
+- **Countries don't all count the same way.** UNESCO asks where students went to school before, but accepts residence or, as a last resort, citizenship. By citizenship, people who grew up in a country can count as international. The data doesn't say who counts how, so treat very high shares, such as the United Arab Emirates' 70%, with care.
 - **For Hong Kong and Macao, "abroad" mostly means mainland China**: more than nine in ten of their international students.
 - **Sudden jumps can be a change in counting.** Canada's number rises by a third in 2007 alone.
 - **There are many gaps.** About 100 countries report a share in a typical recent year. Australia has no share before 2015, and the United States has no number for 2019, 2022 or 2024. Taiwan is not covered.
 - **Students abroad are counted from what host countries report**, and most of those totals, India's included, are UNESCO estimates. Figures for 2025 are incomplete.
 - **Some figures were plainly wrong.** The Maldives lists nearly all its own students as international. We left out its shares since 2019 and eight similar cases.
-- Origins don't always add up to a country's total. A few countries report fractions of students, which we rounded.
+- Origins don't always add up to a country's total.
 
 ## Source and licence
 

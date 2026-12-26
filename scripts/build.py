@@ -181,7 +181,7 @@ def main():
     assert len(hosts) > 2300 and len({h[1] for h in hosts}) > 150 and max(h[2] for h in hosts) >= 2025, len(hosts)
     assert len(senders) > 5400 and len({s[1] for s in senders}) > 200, len(senders)
 
-    write("international-students-by-country", ["country", "country_code", "year", "international_students", "all_students", "international_share", "estimate"], hosts)
+    write("students-by-host-country", ["country", "country_code", "year", "international_students", "all_students", "international_share", "estimate"], hosts)
     write("students-abroad-by-country", ["country", "country_code", "year", "students_abroad", "estimate"], senders)
     write("world-and-regions", ["region", "year", "international_students", "international_share", "students_abroad"], regions)
     write("left-out", ["country", "country_code", "year", "international_students", "international_share", "from_own_country", "reason"], left_out)
